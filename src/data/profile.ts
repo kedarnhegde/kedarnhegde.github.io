@@ -254,7 +254,7 @@ export const profile = {
     },
     {
       name: "Lexi AI",
-      date: "December 2025",
+      date: "April 2026",
       tech: [
         "Python",
         "Jupyter Notebook",
