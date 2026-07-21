@@ -112,7 +112,9 @@ export const profile = {
           title: "Research Assistant",
           dates: "Apr 2026 - Present",
           bullets: [
-            "Engineered the PSyGen framework for privacy-preserving tabular data generation using an Augmented Lagrangian–based optimization algorithm, improving the privacy–utility trade-off from 31% to 51% privacy with only a marginal drop in data quality (98% to 95%), enabling scalable, containerized model evaluation.",
+            "Developed the PSyGen synthetic-data framework using augmented Lagrangian optimization and PyTorch, improving privacy from 31% to 51% while preserving 95% data utility.",
+            "Evaluated and Benchmarked the framework across RealTabFormer and CTAB-GAN+ on 5 real-world datasets, reducing exact-match memorization by more than 62% while preserving downstream predictive utility.",
+            "Built a scalable, reproducible ML evaluation pipeline with Docker and FastAPI to benchmark privacy, utility, and downstream model performance across controlled experiments.",
           ],
           tech: [
             "Python",
@@ -126,6 +128,7 @@ export const profile = {
         },
       ],
     },
+
     {
       company: "ANDPAD Inc.",
       location: "Tokyo, Japan",
@@ -134,9 +137,8 @@ export const profile = {
           title: "Software Engineer II - i18n Team",
           dates: "Jul 2024 - May 2025",
           bullets: [
-            "Delivered multilingual switching (Rails + Nuxt-i18n) with Japanese, English and Vietnamese support for 1500+ users, increasing company revenue by approx. 8%, leveraging modularized microservices for scalability and localized content delivery.",
-            "Built an asynchronous download pipeline (Rails, SQS, AWS Lambda) handling 10K+ requests/day with auto-scaling, load balancing, and Datadog-based monitoring for performance and error tracking, reducing operational costs by 15%.",
-            "Automated i18n validation in CI/CD to catch pre-release translation drift, cutting localization bugs by 30% before production releases.",
+            "Designed a distributed, asynchronous job pipeline (Rails, AWS Lambda, SQS) for scalable processing of 10K+ jobs/day, cutting infrastructure costs by 15% through autoscaling and configurable concurrency.",
+            "Delivered multilingual switching (Ruby on Rails + Nuxt i18n) with Japanese, English, and Vietnamese support for 1,500+ users, contributing to an 8% increase in revenue.",
           ],
           tech: [
             "Ruby on Rails",
@@ -153,10 +155,11 @@ export const profile = {
           title: "Software Engineer I - ANDPAD CHAT Team",
           dates: "Oct 2022 - Jun 2024",
           bullets: [
-            "Integrated GraphQL with Apollo Client to cut over-fetching by 40% and boost frontend load speed by 25% across core user flows.",
-            "Launched reactions feature in Vue/Nuxt, boosting user engagement by 50% and instrumenting error tracking with Sentry in production.",
-            "Migrated Vue 2/Nuxt 2 to Vue 3/Nuxt 3 and Vuex to Pinia, increasing TypeScript coverage by 35% across the frontend codebase.",
-            "Improved reliability by implementing blue-green deployment, expanding unit testing and AAA-structured test coverage (55% to 95%), and leveraging Sentry/Datadog for incident monitoring and RCA; cut MTTR by 40% and improved deployment stability.",
+            "Integrated GraphQL with Apollo Client across core user flows, cutting over-fetching by 40%, improving frontend load speed by 25%, and reducing redundant network calls on high-traffic pages.",
+            "Reduced MTTR by 40% by introducing blue-green deployments, expanding automated test coverage from 55% to 95%, and building Datadog/Sentry observability for incident response.",
+            "Shipped a reactions feature in Vue/Nuxt backed by Firestore for real-time updates, and instrumented Sentry error tracking in production, boosting user engagement by 50%.",
+            "Migrated the codebase from Vue 2/Nuxt 2/Vuex to Vue 3/Nuxt 3/Pinia, increasing TypeScript coverage by 35% across the frontend.",
+            "Collaborated cross-functionally with QA in an Agile/Scrum environment, running Android/iOS UAT cycles, participating in code reviews, and automating i18n validation in CI/CD, catching pre-release translation drift and cutting localization bugs by 30%.",
           ],
           tech: [
             "Vue.js",
@@ -178,9 +181,9 @@ export const profile = {
           title: "Full Stack Intern - Kanban Team",
           dates: "Feb 2022 - Apr 2022",
           bullets: [
-            "Delivered React Kanban board for 500+ users, boosting productivity by 40% with task views and interactions.",
-            "Integrated Redux-based state management with REST APIs to streamline client-server data flow, reduce API response latency, and improve frontend performance under concurrent usage.",
-            "Built a micro-frontend architecture enabling modular deployments, reducing integration time by 25% across modules.",
+            "Delivered a React Kanban board for 500+ users, boosting productivity by 40% through new task views and drag-and-drop interactions.",
+            "Integrated Redux-based state management with REST APIs, reducing redundant network requests through centralized cached state and improving frontend responsiveness under concurrent, high-traffic usage.",
+            "Built a micro-frontend architecture enabling independent modular deployments, reducing cross-team integration time by 25%.",
           ],
           tech: ["React.js", "Micro-frontends", "Bootstrap", "Git", "Agile"],
         },
