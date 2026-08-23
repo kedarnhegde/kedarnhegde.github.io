@@ -112,9 +112,9 @@ export const profile = {
           title: "Research Assistant",
           dates: "Apr 2026 - Present",
           bullets: [
-            "Developed the PSyGen synthetic-data framework using augmented Lagrangian optimization and PyTorch, improving privacy from 31% to 51% while preserving 95% data utility.",
-            "Evaluated and Benchmarked the framework across RealTabFormer and CTAB-GAN+ on 5 real-world datasets, reducing exact-match memorization by more than 62% while preserving downstream predictive utility.",
-            "Built a scalable, reproducible ML evaluation pipeline with Docker and FastAPI to benchmark privacy, utility, and downstream model performance across controlled experiments.",
+            "Developed the PSyGen privacy-preserving synthetic-data framework using PyTorch and augmented Lagrangian optimization, improving privacy from 31% to 51% while preserving 95% data utility.",
+            "Evaluated and benchmarked generative ML models including RealTabFormer and CTAB-GAN+ across 5 real-world datasets, reducing exact-match memorization by 62%+ while preserving downstream predictive utility.",
+            "Built a scalable, reproducible ML evaluation pipeline with Docker and FastAPI to automate model benchmarking and controlled experiments across privacy, utility, and downstream predictive performance.",
           ],
           tech: [
             "Python",
@@ -137,8 +137,8 @@ export const profile = {
           title: "Software Engineer II - i18n Team",
           dates: "Jul 2024 - May 2025",
           bullets: [
-            "Designed a distributed, asynchronous job pipeline (Rails, AWS Lambda, SQS) for scalable processing of 10K+ jobs/day, cutting infrastructure costs by 15% through autoscaling and configurable concurrency.",
-            "Delivered multilingual switching (Ruby on Rails + Nuxt i18n) with Japanese, English, and Vietnamese support for 1,500+ users, contributing to an 8% increase in revenue.",
+            "Migrated Sidekiq / Redis workers to a fault-tolerant, serverless event-driven architecture using AWS Lambda, SQS, and S3, processing 10K+ jobs/day with horizontal autoscaling and DLQ retries while cutting infrastructure costs by 15%.",
+            "Delivered multilingual support using Ruby on Rails and Nuxt i18n for 1,500+ users, contributing to an 8% increase in revenue.",
           ],
           tech: [
             "Ruby on Rails",
@@ -155,11 +155,11 @@ export const profile = {
           title: "Software Engineer I - ANDPAD CHAT Team",
           dates: "Oct 2022 - Jun 2024",
           bullets: [
-            "Integrated GraphQL with Apollo Client across core user flows, cutting over-fetching by 40%, improving frontend load speed by 25%, and reducing redundant network calls on high-traffic pages.",
-            "Reduced MTTR by 40% by introducing blue-green deployments, expanding automated test coverage from 55% to 95%, and building Datadog/Sentry observability for incident response.",
-            "Shipped a reactions feature in Vue/Nuxt backed by Firestore for real-time updates, and instrumented Sentry error tracking in production, boosting user engagement by 50%.",
-            "Migrated the codebase from Vue 2/Nuxt 2/Vuex to Vue 3/Nuxt 3/Pinia, increasing TypeScript coverage by 35% across the frontend.",
-            "Collaborated cross-functionally with QA in an Agile/Scrum environment, running Android/iOS UAT cycles, participating in code reviews, and automating i18n validation in CI/CD, catching pre-release translation drift and cutting localization bugs by 30%.",
+            "Designed and implemented a GraphQL API architecture with Apollo Client to migrate core user flows from REST, reducing API over-fetching by 40%, improving page load speed by 25%, and reducing redundant network requests.",
+            "Reduced MTTR by 40% through blue-green deployments, CI/CD automation, and production incident response; expanded unit test coverage from 55% to 95% and implemented Datadog/Sentry monitoring and Slack alerts.",
+            "Built real-time messaging features using Vue/Nuxt, Firestore, and WebSockets, including reactions that increased user engagement by 50%, with Firebase Analytics for product telemetry.",
+            'Modernized and migrated the frontend from Vue 2/Nuxt 2/Vuex to Vue 3/Nuxt 3/Pinia, increasing TypeScript coverage by 35% and achieving end-to-end type safety by eliminating "any" types across application and unit test code.',
+            "Collaborated cross-functionally with QA, Product, and Customer Experience in Agile/Scrum, translating customer feedback into technical requirements while practicing TDD, peer code reviews, and automated i18n validation, reducing localization bugs by 30%.",
           ],
           tech: [
             "Vue.js",
@@ -182,7 +182,7 @@ export const profile = {
           dates: "Feb 2022 - Apr 2022",
           bullets: [
             "Delivered a React Kanban board for 500+ users, boosting productivity by 40% through new task views and drag-and-drop interactions.",
-            "Integrated Redux-based state management with REST APIs, reducing redundant network requests through centralized cached state and improving frontend responsiveness under concurrent, high-traffic usage.",
+            "Integrated Redux state management with REST APIs and client-side caching, reducing redundant network requests and improving frontend performance and responsiveness under concurrent, high-traffic usage.",
             "Built a micro-frontend architecture enabling independent modular deployments, reducing cross-team integration time by 25%.",
           ],
           tech: ["React.js", "Micro-frontends", "Bootstrap", "Git", "Agile"],
