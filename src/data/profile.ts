@@ -43,6 +43,7 @@ export const profile = {
       "SQL",
       "C++",
       "Ruby",
+      "Rust",
       "Java",
       "Go",
       "C",
@@ -62,13 +63,7 @@ export const profile = {
       "Redux",
       "Pinia",
     ],
-    databases: [
-      "MySQL",
-      "PostgreSQL",
-      "Firestore",
-      "MongoDB",
-      "Amazon DynamoDB",
-    ],
+    databases: ["MySQL", "PostgreSQL", "Firestore", "MongoDB", "DynamoDB"],
     cloud: [
       "AWS Lambda",
       "Amazon SQS",
