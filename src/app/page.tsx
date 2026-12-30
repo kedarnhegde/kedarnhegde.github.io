@@ -105,10 +105,10 @@ export default function HomePage() {
               <h2 className="text-3xl md:text-4xl font-black text-gray-900 mb-2">Let&apos;s Connect</h2>
               <p className="text-base text-gray-600 mb-10">Get in touch with me</p>
             </motion.div>
-            <div className="grid md:grid-cols-2 gap-6">
+            <div className="grid gap-6 md:grid-cols-6">
               <motion.a
                 href={`mailto:${profile.email}`}
-                className="bg-gradient-to-br from-blue-500 to-blue-700 text-white p-8 rounded-3xl shadow-2xl hover:shadow-blue-300 transition-all"
+                className="bg-gradient-to-br from-blue-500 to-blue-700 text-white p-8 rounded-3xl shadow-2xl hover:shadow-blue-300 transition-all md:col-span-3"
                 whileHover={{ scale: 1.02, y: -5 }}
               >
                 <div className="text-4xl mb-4">📧</div>
@@ -117,7 +117,7 @@ export default function HomePage() {
               </motion.a>
               <motion.a
                 href={`tel:${profile.phone.replace(/[^+\d]/g, "")}`}
-                className="bg-gradient-to-br from-emerald-500 to-teal-600 text-white p-8 rounded-3xl shadow-2xl hover:shadow-emerald-300 transition-all"
+                className="bg-gradient-to-br from-emerald-500 to-teal-600 text-white p-8 rounded-3xl shadow-2xl hover:shadow-emerald-300 transition-all md:col-span-3"
                 whileHover={{ scale: 1.02, y: -5 }}
               >
                 <div className="text-4xl mb-4">📞</div>
@@ -128,7 +128,7 @@ export default function HomePage() {
                 href={profile.links.linkedin}
                 target="_blank"
                 rel="noreferrer"
-                className="bg-gradient-to-br from-[#0077b5] to-[#005582] text-white p-8 rounded-3xl shadow-2xl hover:shadow-blue-400 transition-all"
+                className="bg-gradient-to-br from-[#0077b5] to-[#005582] text-white p-8 rounded-3xl shadow-2xl hover:shadow-blue-400 transition-all md:col-span-2"
                 whileHover={{ scale: 1.02, y: -5 }}
               >
                 <div className="text-4xl mb-4">🔗</div>
@@ -139,12 +139,23 @@ export default function HomePage() {
                 href={profile.links.github}
                 target="_blank"
                 rel="noreferrer"
-                className="bg-gradient-to-br from-[#24292e] to-[#000000] text-white p-8 rounded-3xl shadow-2xl hover:shadow-gray-500 transition-all"
+                className="bg-gradient-to-br from-[#24292e] to-[#000000] text-white p-8 rounded-3xl shadow-2xl hover:shadow-gray-500 transition-all md:col-span-2"
                 whileHover={{ scale: 1.02, y: -5 }}
               >
                 <div className="text-4xl mb-4">👨‍💻</div>
                 <h3 className="text-2xl font-bold mb-2">GitHub</h3>
                 <p className="text-white/90">View my code</p>
+              </motion.a>
+              <motion.a
+                href={profile.links.leetcode}
+                target="_blank"
+                rel="noreferrer"
+                className="bg-gradient-to-br from-[#FFA116] to-[#C2410C] text-white p-8 rounded-3xl shadow-2xl hover:shadow-orange-300 transition-all md:col-span-2"
+                whileHover={{ scale: 1.02, y: -5 }}
+              >
+                <div className="text-4xl mb-4">🧩</div>
+                <h3 className="text-2xl font-bold mb-2">LeetCode</h3>
+                <p className="text-white/90">See my solutions</p>
               </motion.a>
             </div>
           </section>

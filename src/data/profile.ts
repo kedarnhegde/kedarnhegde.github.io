@@ -27,6 +27,7 @@ export const profile = {
   links: {
     linkedin: "https://linkedin.com/in/kedar-hegde/",
     github: "https://github.com/kedarnhegde",
+    leetcode: "https://leetcode.com/u/kedar_hegde/",
     resume:
       "https://drive.google.com/file/d/1l0vYz4ozakizUMwKmhiFzETSJTgtNEZY/view?usp=sharing",
   },
